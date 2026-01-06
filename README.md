@@ -1,9 +1,9 @@
 # 🌸 Hey there, I'm Remembrance!
 
 <!-- badges: start -->
-[![GitHub followers](https://img.shields.io/github/followers/Remembrance-py?label=Followers&style=social)](https://github.com/Remembrance-py)
-[![GitHub stars](https://img.shields.io/github/stars/Remembrance-py?style=social)](https://github.com/Remembrance-py/stargazers)
-[![Top Language](https://img.shields.io/github/languages/top/Remembrance-py?color=blue)](https://github.com/Remembrance-py)
+[![GitHub followers](https://img.shields.io/github/followers/Remembrance-py)<br>
+![GitHub stars](https://img.shields.io/github/stars/Remembrance-py?style=social)](https://github.com/Remembrance-py/stargazers)<br>
+![Visitors](https://api.visitorbadge.io/api/visitors?path=Remembrance-py&labelColor=%23d9e3f0&countColor=%23f47373)
 <!-- badges: end -->
 
 I’m a C++ / C# developer who also enjoys crafting clean, responsive front-ends with **React** and **TailwindCSS**.  
@@ -12,9 +12,12 @@ When I’m not debugging or building components, I’m probably refining a layou
 ---
 
 ### 🧠 Tech Stack
-- 💻 **Languages:** C++, C#, Python  
-- ⚛️ **Front-end:** React, TailwindCSS  
-- 🎨 **Design:** Figma  
+- 💻 **Back-end:**
+>  ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+- ⚛️ **Front-end:**
+> ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
+- 🎨 **Design:**
+> ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
 
 ---
 
@@ -23,12 +26,6 @@ I like bringing functionality and aesthetics together — efficient code, smooth
 Always learning, always refining.
 
 > "Good code should feel as elegant as good design."
-
----
-
-### 📊 GitHub Stats  
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=Remembrance-py&show_icons=true&theme=light)](https://github.com/Remembrance-py) :contentReference[oaicite:0]{index=0}  
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Remembrance-py&layout=compact&langs_count=5&theme=light)](https://github.com/Remembrance-py) :contentReference[oaicite:1]{index=1}
 
 ---
 
@@ -41,6 +38,5 @@ Always learning, always refining.
 - I believe that good software is a harmony of code, design, and usability.
 
 </details>
+*Thanks for stopping by — let’s build something beautiful and functional together.* 
 
-
-*Thanks for stopping by — let’s build something beautiful and functional together.*
